@@ -30,6 +30,10 @@ https://www.it-agency.ru/blog/prompts-text-rewriting/
 https://habr.com/ru/articles/1023036/  
 https://habr.com/ru/companies/tsnis/articles/1054802/
 
-# Вкс ПБ.
+# Антропогенез
 
-В рамках одного спула — либо отводы, либо гибу.
+## Асуанский карьер
+
+Фильм Склярова
+
+Фильм канала Протоцивилизация.
