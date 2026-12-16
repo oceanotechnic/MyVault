@@ -37,3 +37,7 @@ https://habr.com/ru/companies/tsnis/articles/1054802/
 Фильм Склярова
 
 Фильм канала Протоцивилизация.
+
+# Sarma Foka
+
+https://www.instagram.com/reel/DMI594BoJqN/
