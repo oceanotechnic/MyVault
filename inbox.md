@@ -52,3 +52,5 @@ https://www.mekopro.com/navisworks-3d-vid
 
 
 https://vk.ru/wall-225478576_24
+
+https://mapmagic.app/events/novgorodskiy-trakt-2027
